@@ -1,5 +1,19 @@
 # Smart Campus Parking & Permit Management System
 
+## Build and run
+    # with g++
+    g++ -std=c++17 -O2 -o parking main.cpp app/App.cpp controller/*.cpp repository/Storage.cpp
+    ./parking
+
+    # run the automated tests
+    g++ -std=c++17 -o run_tests tests/tests.cpp controller/*.cpp repository/Storage.cpp app/App.cpp
+    ./run_tests
+
+    # or with CMake
+    mkdir build && cd build && cmake .. && make && ./parking && ./run_tests
+
+Data is saved as CSV files in `data/` (delete the folder to reset to the demo data).
+
 ## Demo logins (password for all: 1234)
 | Role | Email |
 |---|---|
